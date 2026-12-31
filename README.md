@@ -23,7 +23,7 @@ ChromaDB and a configurable LLM (Google Gemini by default, or any OpenAI-compati
 - **Runs for free:** embeddings, re-ranking (ONNX Runtime, no PyTorch needed) and OCR run locally; the LLM can be Google Gemini's
   free tier, a local Ollama model, OpenAI or Anthropic.
 - **Built carefully:** layered design (routes → services → repositories), file-content validation,
-  prompt-injection defences, background indexing, and 125 automated tests.
+  prompt-injection defences, background indexing, and 174 automated tests.
 
 **🌐 Live demo:** https://vidhi-rag-document-chatbot.vercel.app. Same app, with cloud parts where
 Vercel can't run local ones: Gemini embeddings and Gemini OCR, Postgres + pgvector (Neon) for storage,
